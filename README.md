@@ -54,7 +54,7 @@
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jaimaSad23&bg_color=1b0f2e&color=e9dcff&line=f7a8c4&point=8fe3d8&area=true&area_color=8e5bd6&title_color=f7a8c4&hide_border=false&border_color=8e5bd6&custom_title=Daily%20Training%20Log" alt="Activity graph"/>
+  <img width="100%" src="./assets/activity-graph.svg" alt="Activity graph"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>

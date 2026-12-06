@@ -1,5 +1,8 @@
 """Generate locally hosted SVG cards from public GitHub API data."""
 import json
+import datetime as dt
+import re
+from html.parser import HTMLParser
 import os
 from collections import Counter
 from html import escape
@@ -21,9 +24,10 @@ def label(x, y, value, color="#e9dcff", size=12):
     return f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}">{escape(str(value))}</text>'
 
 
-def render(user, repos, languages):
-    stats = [("Public repositories", len(repos)), ("Stars received", sum(r["stargazers_count"] for r in repos)), ("Forks received", sum(r["forks_count"] for r in repos)), ("Followers", user["followers"])]
+def render(user, repos, languages, initial=False):
+    stats = [("Public repositories", len(repos)), ("Stars received", sum(r["stargazers_count"] for r in repos)), ("Forks received", "—" if initial else sum(r["forks_count"] for r in repos)), ("Followers", user["followers"])]
     body = "".join(label(25, 65 + i*28, k) + label(330, 65 + i*28, v, "#8fe3d8", 14) for i, (k,v) in enumerate(stats))
+    if initial: body += label(25, 185, "Public profile snapshot · Dec 6, 2026", "#c8a2ff", 10)
     first = card("Wisteria Mansion Records", body)
     total = sum(languages.values())
     top = languages.most_common(5)
@@ -40,7 +44,7 @@ def render(user, repos, languages):
         lx, ly = 25+col*205, 82+row*29
         body += f'<circle cx="{lx+5}" cy="{ly-4}" r="4" fill="{color}"/>' + label(lx+16, ly, f"{name[:19]} {value/total:.1%}", size=11)
     if not top: body = label(25, 85, "No public language data available.")
-    body += label(25, 181, "Language bytes in public, non-fork repositories", "#c8a2ff", 10)
+    body += label(25, 181, "Primary languages by repo count (initial snapshot)" if initial else "Language bytes in public, non-fork repositories", "#c8a2ff", 10)
     return first, card("Top Languages", body)
 
 
@@ -52,8 +56,91 @@ def api(path):
         return json.load(response)
 
 
+
+def activity_card(days):
+    """Render the most recent 30 dated contribution counts."""
+    days = sorted(days.items())[-30:]
+    if not days:
+        raise ValueError("No contribution calendar data returned")
+    maximum = max(1, max(v for _, v in days))
+    top = max(4, ((maximum + 3) // 4) * 4)
+    left, right, baseline, height = 64, 865, 215, 138
+    x = lambda i: left + (right-left)*i/max(1,len(days)-1)
+    y = lambda v: baseline - height*v/top
+    points = [(x(i), y(v)) for i, (_,v) in enumerate(days)]
+    line = ' '.join(f'{a:.1f},{b:.1f}' for a,b in points)
+    area = f'{left},{baseline} {line} {right},{baseline}'
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" role="img" aria-label="Daily Training Log: GitHub contributions over 30 days">', '<rect x="1" y="1" width="898" height="274" rx="12" fill="#1b0f2e" stroke="#8e5bd6"/>', '<g font-family="Verdana, Arial, sans-serif">', label(25,32,"Daily Training Log", "#f7a8c4", 19),label(25,54,f"Last {len(days)} days · {sum(v for _,v in days)} contributions", "#c8a2ff", 11)]
+    for i in range(5):
+        value=top*i//4
+        yy=y(value)
+        parts += [f'<path d="M{left} {yy} H{right}" stroke="#8e5bd6" stroke-opacity=".24"/>',label(30,yy+4,value,size=11)]
+    parts += [f'<polygon points="{area}" fill="#8e5bd6" opacity=".25"/>',f'<polyline points="{line}" fill="none" stroke="#f7a8c4" stroke-width="2.5" stroke-linejoin="round"/>']
+    for i, (day,v) in enumerate(days):
+        a,b=points[i]
+        parts += [f'<circle cx="{a:.1f}" cy="{b:.1f}" r="3" fill="#8fe3d8"><title>{day}: {v} contributions</title></circle>']
+        if i in {0,7,14,21,len(days)-1}:
+            anchor = 'start' if i==0 else 'end' if i==len(days)-1 else 'middle'
+            parts += [f'<text x="{a:.1f}" y="237" text-anchor="{anchor}" fill="#e9dcff" font-size="11">{dt.date.fromisoformat(day).strftime("%b %d")}</text>']
+    parts += [label(25,260,"GitHub contribution calendar · through " + days[-1][0],"#c8a2ff",10),'</g></svg>']
+    return ''.join(parts)
+
+
+class CalendarParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.cells = {}; self.tips = {}; self.tip = None
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if a.get('data-date') and a.get('id'):
+            self.cells[a['id']] = a['data-date']
+        if tag == 'tool-tip' and a.get('for'):
+            self.tip = a['for']; self.tips[self.tip] = ''
+    def handle_data(self, text):
+        if self.tip: self.tips[self.tip] += text
+    def handle_endtag(self, tag):
+        if tag == 'tool-tip': self.tip = None
+    def counts(self):
+        result = {}
+        for key, date in self.cells.items():
+            match = re.search(r'(No|[0-9,]+) contributions?\b', self.tips.get(key,''), re.I)
+            if match:
+                value=match.group(1)
+                result[date]=0 if value.lower()=='no' else int(value.replace(',',''))
+        return result
+
+
+def get_calendar(username):
+    today = dt.datetime.now(dt.timezone.utc).date()
+    start = today - dt.timedelta(days=29)
+    token = os.getenv('GITHUB_TOKEN')
+    if token:
+        try:
+            query = """query($login:String!, $from:DateTime!, $to:DateTime!) {
+                user(login:$login) { contributionsCollection(from:$from,to:$to) {
+                    contributionCalendar { weeks { contributionDays { date contributionCount } } }
+                } } }"""
+            variables = {'login':username, 'from':start.isoformat()+'T00:00:00Z', 'to':today.isoformat()+'T23:59:59Z'}
+            req = Request('https://api.github.com/graphql', data=json.dumps({'query':query,'variables':variables}).encode(), headers={'Authorization':'Bearer '+token,'Content-Type':'application/json','User-Agent':'wisteria-profile-stats'})
+            with urlopen(req,timeout=40) as response: data=json.load(response)
+            if data.get('errors'): raise RuntimeError(str(data['errors']))
+            weeks=data['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+            days={d['date']:d['contributionCount'] for w in weeks for d in w['contributionDays'] if start.isoformat()<=d['date']<=today.isoformat()}
+            if len(days)==30: return days
+            raise RuntimeError('Incomplete GraphQL calendar')
+        except Exception as exc:
+            print('GraphQL calendar unavailable; trying public profile:', exc)
+    req=Request('https://github.com/users/'+quote(username,safe='')+'/contributions',headers={'User-Agent':'Mozilla/5.0','Accept-Language':'en-US,en;q=0.9'})
+    with urlopen(req,timeout=40) as response: html=response.read().decode('utf-8')
+    parser=CalendarParser(); parser.feed(html)
+    days={k:v for k,v in parser.counts().items() if start.isoformat()<=k<=today.isoformat()}
+    if len(days)<29: raise RuntimeError('Incomplete public contribution calendar; keeping existing graph')
+    return days
+
+
 def main():
-    name = quote(os.environ.get("PROFILE_USERNAME", "jaimaSad23"), safe="")
+    username = os.environ.get("PROFILE_USERNAME", "jaimaSad23")
+    name = quote(username, safe="")
     user = api(f"/users/{name}")
     repos = []
     page = 1
@@ -70,6 +157,11 @@ def main():
     cards = render(user, repos, langs)
     for filename, svg in zip(("github-stats.svg", "top-languages.svg"), cards):
         (ASSETS / filename).write_text(svg, encoding="utf-8")
+    try:
+        graph = activity_card(get_calendar(username))
+        (ASSETS / "activity-graph.svg").write_text(graph, encoding="utf-8")
+    except Exception as exc:
+        print(f"::warning::Activity graph refresh failed; previous graph retained: {exc}")
 
 
 if __name__ == "__main__":
