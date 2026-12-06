@@ -155,7 +155,7 @@ def main():
             owner, repo_name = repo["full_name"].split("/", 1)
             langs.update(api(f"/repos/{quote(owner,safe='')}/{quote(repo_name,safe='')}/languages"))
     cards = render(user, repos, langs)
-    for filename, svg in zip(("github-stats.svg", "top-languages.svg"), cards):
+    for filename, svg in zip(("mansion-records.svg", "language-records.svg"), cards):
         (ASSETS / filename).write_text(svg, encoding="utf-8")
     try:
         graph = activity_card(get_calendar(username))

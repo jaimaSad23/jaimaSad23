@@ -36,8 +36,8 @@
 <img src="./assets/title-training.svg" width="100%" alt="Training Records"/>
 
 <div align="center">
-  <img height="170" src="./assets/github-stats.svg" alt="GitHub stats"/>
-  <img height="170" src="./assets/top-languages.svg" alt="Top languages"/>
+  <img height="170" src="./assets/mansion-records.svg" alt="GitHub stats"/>
+  <img height="170" src="./assets/language-records.svg" alt="Top languages"/>
 </div>
 
 <div align="center">
@@ -58,15 +58,5 @@
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 🌐 Send a Butterfly
-
-<div align="center">
-  <a href="https://github.com/jaimaSad23"><img src="https://img.shields.io/badge/GitHub-1b0f2e?style=for-the-badge&logo=github&logoColor=f7a8c4" alt="GitHub"/></a>
-  <!-- Add your own links, e.g. LinkedIn or email:
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-1b0f2e?style=for-the-badge&logo=linkedin&logoColor=c8a2ff" alt="LinkedIn"/></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-1b0f2e?style=for-the-badge&logo=gmail&logoColor=8fe3d8" alt="Email"/></a>
-  -->
-</div>
 
 <img src="./assets/footer.svg" width="100%" alt="Even the smallest wing can carry great strength. Thank you for visiting my mansion."/>
