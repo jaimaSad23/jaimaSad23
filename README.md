@@ -7,9 +7,7 @@
 </a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=jaimaSad23&label=Mansion%20visitors&color=8e5bd6&style=for-the-badge" alt="Profile views"/>
-  <a href="https://github.com/jaimaSad23?tab=followers"><img src="https://img.shields.io/github/followers/jaimaSad23?label=Followers&style=for-the-badge&color=f7a8c4&labelColor=1b0f2e" alt="Followers"/></a>
-  <a href="https://github.com/jaimaSad23?tab=repositories"><img src="https://img.shields.io/github/stars/jaimaSad23?label=Stars&style=for-the-badge&color=8fe3d8&labelColor=1b0f2e" alt="Stars"/></a>
+  <a href="https://github.com/jaimaSad23?tab=followers"><img src="https://img.shields.io/github/followers/jaimaSad23?label=Mansion%20Followers&style=for-the-badge&color=f7a8c4&labelColor=1b0f2e" alt="Mansion Followers"/></a>
 </p>
 
 </div>
