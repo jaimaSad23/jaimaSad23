@@ -16,4 +16,4 @@
 
 **Palette:** sakura pink `#f7a8c4` · lavender `#c8a2ff` · violet `#8e5bd6` · teal `#8fe3d8` · night `#1b0f2e`
 
-*Tip:* if a stats card ever shows an error, the public `github-readme-stats` server is rate-limited; deploy your own copy on Vercel (one click from its GitHub page) and swap the domain.
+**Training Records:** After uploading the updated files, go to Actions → Update Training Records → Run workflow. It saves two local SVG cards and refreshes them daily. No external stats-card service or personal access token is needed. If pushes are blocked, allow Actions read/write permissions and check branch protection. The cards show public repository statistics and language bytes from public non-fork repositories. The existing streak and activity images are unchanged.

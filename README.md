@@ -33,11 +33,11 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📜 Training Records
+<img src="./assets/title-training.svg" width="100%" alt="Training Records"/>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jaimaSad23&show_icons=true&bg_color=1b0f2e&title_color=f7a8c4&text_color=e9dcff&icon_color=8fe3d8&border_color=8e5bd6&ring_color=c8a2ff&custom_title=Wisteria%20Mansion%20Records" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaimaSad23&layout=compact&bg_color=1b0f2e&title_color=f7a8c4&text_color=e9dcff&border_color=8e5bd6&custom_title=Breathing%20Styles%20(Languages)" alt="Top languages"/>
+  <img height="170" src="./assets/github-stats.svg" alt="GitHub stats"/>
+  <img height="170" src="./assets/top-languages.svg" alt="Top languages"/>
 </div>
 
 <div align="center">
