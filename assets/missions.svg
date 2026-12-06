@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 570" width="1200" height="570"><style>
+.fall{animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
+.rise{animation-name:rise;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+@keyframes fall{0%{transform:translate(0,-30px) rotate(0deg)}50%{transform:translate(-70px,285px) rotate(260deg)}100%{transform:translate(-140px,600px) rotate(560deg)}}
+@keyframes rise{0%{transform:translate(0,590px) rotate(0deg);opacity:0}20%{opacity:1}100%{transform:translate(40px,-20px) rotate(300deg);opacity:0}}
+.sway{animation:sway 6s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.fade{opacity:0;animation:fade 1.6s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.glow{animation:glow 4s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+.spin{animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+</style><style>
+.float{animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.pop{opacity:0;animation:pop .9s cubic-bezier(.2,.9,.3,1.3) forwards}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+.slide{opacity:0;animation:slide 1s ease-out forwards}
+@keyframes slide{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:translateX(0)}}
+.run{stroke-dasharray:60 540;animation:run 4s linear infinite}
+@keyframes run{to{stroke-dashoffset:-600}}
+.sweep{animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1300px)}}
+</style><defs>
+<linearGradient id="wPink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd6e7"/><stop offset="1" stop-color="#f7a8c4"/></linearGradient>
+<linearGradient id="wViolet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fe3d8"/><stop offset="0.6" stop-color="#c8a2ff"/><stop offset="1" stop-color="#8e5bd6"/></linearGradient>
+<linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#f7a8c4"/><stop offset="0.5" stop-color="#c8a2ff"/><stop offset="1" stop-color="#8fe3d8"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="shimmerLine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#f7a8c4"/><stop offset="0.5" stop-color="#c8a2ff"/><stop offset="1" stop-color="#8fe3d8"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-600 0;600 0;-600 0" dur="8s" repeatCount="indefinite"/>
+</linearGradient><path id="petal" d="M0,-9 C6,-6 7,3 0,9 C-7,3 -6,-6 0,-9Z"/><g id="bfM" transform="scale(0.9)"><g><animateTransform attributeName="transform" type="scale" values="1 1;0.22 1;1 1" dur="0.45s" repeatCount="indefinite"/><path d="M0,0 C6,-18 28,-24 25,-6 C23,3 10,4 0,0Z" fill="url(#wViolet)"/><path d="M0,0 C11,2 21,9 14,19 C8,25 2,12 0,0Z" fill="url(#wViolet)" opacity="0.85"/><circle cx="16" cy="-9" r="2.2" fill="#fff" opacity="0.55"/></g><g transform="scale(-1,1)"><g><animateTransform attributeName="transform" type="scale" values="1 1;0.22 1;1 1" dur="0.45s" repeatCount="indefinite"/><path d="M0,0 C6,-18 28,-24 25,-6 C23,3 10,4 0,0Z" fill="url(#wViolet)"/><path d="M0,0 C11,2 21,9 14,19 C8,25 2,12 0,0Z" fill="url(#wViolet)" opacity="0.85"/><circle cx="16" cy="-9" r="2.2" fill="#fff" opacity="0.55"/></g></g><ellipse rx="1.8" ry="9" fill="#1b0f2e" stroke="#fff" stroke-opacity="0.4" stroke-width="0.6"/><path d="M0,-8 C-2,-14 -5,-16 -7,-17 M0,-8 C2,-14 5,-16 7,-17" stroke="#fff" stroke-opacity="0.6" stroke-width="0.7" fill="none"/></g>
+<linearGradient id="mcard" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2d1747"/><stop offset="1" stop-color="#1b0f2e"/></linearGradient>
+<linearGradient id="glint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="cards"><rect x="150" y="14" width="900" height="92" rx="14"/><rect x="150" y="124" width="900" height="92" rx="14"/><rect x="150" y="234" width="900" height="92" rx="14"/><rect x="150" y="344" width="900" height="92" rx="14"/><rect x="150" y="454" width="900" height="92" rx="14"/></clipPath></defs>
+<g transform="translate(220,0)"><g class="fall" style="animation-duration:13.3s;animation-delay:-3.6s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.87" transform="scale(0.41)"/></g></g>
+<g transform="translate(100,0)"><g class="fall" style="animation-duration:13.0s;animation-delay:-0.9s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.55" transform="scale(0.75)"/></g></g>
+<g transform="translate(1193,0)"><g class="fall" style="animation-duration:9.9s;animation-delay:-9.1s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.76" transform="scale(0.65)"/></g></g>
+<g transform="translate(286,0)"><g class="fall" style="animation-duration:7.8s;animation-delay:-1.3s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.92" transform="scale(0.42)"/></g></g>
+<g transform="translate(754,0)"><g class="fall" style="animation-duration:10.7s;animation-delay:-2.2s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.62" transform="scale(0.58)"/></g></g>
+<g transform="translate(416,0)"><g class="fall" style="animation-duration:7.1s;animation-delay:-1.8s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.75" transform="scale(0.41)"/></g></g>
+<g transform="translate(1174,0)"><g class="fall" style="animation-duration:10.6s;animation-delay:-2.6s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.88" transform="scale(0.58)"/></g></g>
+<g transform="translate(519,0)"><g class="fall" style="animation-duration:10.5s;animation-delay:-8.7s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.67" transform="scale(0.56)"/></g></g>
+<g transform="translate(258,0)"><g class="fall" style="animation-duration:8.6s;animation-delay:-1.7s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.80" transform="scale(0.75)"/></g></g>
+<g transform="translate(486,0)"><g class="fall" style="animation-duration:9.4s;animation-delay:-0.5s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.80" transform="scale(0.45)"/></g></g>
+<g transform="translate(1056,0)"><g class="fall" style="animation-duration:10.0s;animation-delay:-0.6s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.90" transform="scale(0.67)"/></g></g>
+<g transform="translate(805,0)"><g class="fall" style="animation-duration:9.0s;animation-delay:-2.2s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.62" transform="scale(0.52)"/></g></g>
+<g transform="translate(150,14)"><g class="slide" style="animation-delay:0.00s">
+<rect width="900" height="92" rx="14" fill="url(#mcard)" stroke="#f7a8c4" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="0" y="12" width="5" height="68" rx="2.5" fill="#f7a8c4"/>
+<g transform="translate(58,46.0)"><g class="pulse"><use xlink:href="#bfM"/></g></g>
+<text x="105" y="42.0" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="1" fill="#f6ecff">CareLink</text>
+<text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#f7a8c4">Flutter · Django · Healthcare application</text>
+<g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#f7a8c4" fill-opacity="0.15" stroke="#f7a8c4" stroke-opacity="0.6"/>
+<text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#f7a8c4">✔ CLEARED</text></g>
+</g></g><g transform="translate(150,124)"><g class="slide" style="animation-delay:0.25s">
+<rect width="900" height="92" rx="14" fill="url(#mcard)" stroke="#c8a2ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="0" y="12" width="5" height="68" rx="2.5" fill="#c8a2ff"/>
+<g transform="translate(58,46.0)"><g class="pulse"><use xlink:href="#bfM"/></g></g>
+<text x="105" y="42.0" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="1" fill="#f6ecff">Verilog Assignment</text>
+<text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#c8a2ff">Computer organization · Verilog</text>
+<g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#c8a2ff" fill-opacity="0.15" stroke="#c8a2ff" stroke-opacity="0.6"/>
+<text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#c8a2ff">✔ CLEARED</text></g>
+</g></g><g transform="translate(150,234)"><g class="slide" style="animation-delay:0.50s">
+<rect width="900" height="92" rx="14" fill="url(#mcard)" stroke="#8fe3d8" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="0" y="12" width="5" height="68" rx="2.5" fill="#8fe3d8"/>
+<g transform="translate(58,46.0)"><g class="pulse"><use xlink:href="#bfM"/></g></g>
+<text x="105" y="42.0" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="1" fill="#f6ecff">16-bit MIPS-inspired Processor</text>
+<text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#8fe3d8">R-type and I-type datapath · Logisim</text>
+<g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#8fe3d8" fill-opacity="0.15" stroke="#8fe3d8" stroke-opacity="0.6"/>
+<text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#8fe3d8">✔ CLEARED</text></g>
+</g></g><g transform="translate(150,344)"><g class="slide" style="animation-delay:0.75s">
+<rect width="900" height="92" rx="14" fill="url(#mcard)" stroke="#f7a8c4" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="0" y="12" width="5" height="68" rx="2.5" fill="#f7a8c4"/>
+<g transform="translate(58,46.0)"><g class="pulse"><use xlink:href="#bfM"/></g></g>
+<text x="105" y="42.0" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="1" fill="#f6ecff">Resistor Calculator</text>
+<text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#f7a8c4">Python · Electronics utility</text>
+<g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#f7a8c4" fill-opacity="0.15" stroke="#f7a8c4" stroke-opacity="0.6"/>
+<text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#f7a8c4">✔ CLEARED</text></g>
+</g></g><g transform="translate(150,454)"><g class="slide" style="animation-delay:1.00s">
+<rect width="900" height="92" rx="14" fill="url(#mcard)" stroke="#c8a2ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="0" y="12" width="5" height="68" rx="2.5" fill="#c8a2ff"/>
+<g transform="translate(58,46.0)"><g class="pulse"><use xlink:href="#bfM"/></g></g>
+<text x="105" y="42.0" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="1" fill="#f6ecff">MCU Energy Mode Analyzer</text>
+<text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#c8a2ff">Python · Power consumption analysis</text>
+<g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#c8a2ff" fill-opacity="0.15" stroke="#c8a2ff" stroke-opacity="0.6"/>
+<text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#c8a2ff">✔ CLEARED</text></g>
+</g></g>
+<g clip-path="url(#cards)"><rect class="sweep" x="0" y="0" width="160" height="570" fill="url(#glint)" transform="skewX(-20)"/></g></svg>

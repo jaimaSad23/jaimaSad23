@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 270" width="1200" height="270"><style>
+.fall{animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
+.rise{animation-name:rise;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+@keyframes fall{0%{transform:translate(0,-30px) rotate(0deg)}50%{transform:translate(-70px,135px) rotate(260deg)}100%{transform:translate(-140px,300px) rotate(560deg)}}
+@keyframes rise{0%{transform:translate(0,290px) rotate(0deg);opacity:0}20%{opacity:1}100%{transform:translate(40px,-20px) rotate(300deg);opacity:0}}
+.sway{animation:sway 6s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.fade{opacity:0;animation:fade 1.6s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.glow{animation:glow 4s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+.spin{animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+</style><style>
+.float{animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.pop{opacity:0;animation:pop .9s cubic-bezier(.2,.9,.3,1.3) forwards}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+.slide{opacity:0;animation:slide 1s ease-out forwards}
+@keyframes slide{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:translateX(0)}}
+.run{stroke-dasharray:60 540;animation:run 4s linear infinite}
+@keyframes run{to{stroke-dashoffset:-600}}
+.sweep{animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1300px)}}
+</style><defs>
+<linearGradient id="wPink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd6e7"/><stop offset="1" stop-color="#f7a8c4"/></linearGradient>
+<linearGradient id="wViolet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fe3d8"/><stop offset="0.6" stop-color="#c8a2ff"/><stop offset="1" stop-color="#8e5bd6"/></linearGradient>
+<linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#f7a8c4"/><stop offset="0.5" stop-color="#c8a2ff"/><stop offset="1" stop-color="#8fe3d8"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="shimmerLine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#f7a8c4"/><stop offset="0.5" stop-color="#c8a2ff"/><stop offset="1" stop-color="#8fe3d8"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-600 0;600 0;-600 0" dur="8s" repeatCount="indefinite"/>
+</linearGradient><path id="petal" d="M0,-9 C6,-6 7,3 0,9 C-7,3 -6,-6 0,-9Z"/><g id="bl0"><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(0)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(72)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(144)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(216)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(288)"/><circle r="3.5" fill="#ffe28a"/></g><g id="bl1"><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(0)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(72)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(144)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(216)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(288)"/><circle r="3.5" fill="#ffe28a"/></g><g id="bl2"><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#8fe3d8" opacity="0.9" transform="rotate(0)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#8fe3d8" opacity="0.9" transform="rotate(72)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#8fe3d8" opacity="0.9" transform="rotate(144)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#8fe3d8" opacity="0.9" transform="rotate(216)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#8fe3d8" opacity="0.9" transform="rotate(288)"/><circle r="3.5" fill="#ffe28a"/></g>
+<linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b0f2e"/><stop offset="1" stop-color="#2d1747"/></linearGradient></defs>
+<g transform="translate(1008,0)"><g class="fall" style="animation-duration:7.0s;animation-delay:-5.3s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.93" transform="scale(0.74)"/></g></g>
+<g transform="translate(235,0)"><g class="fall" style="animation-duration:7.1s;animation-delay:-5.2s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.71" transform="scale(0.50)"/></g></g>
+<g transform="translate(1199,0)"><g class="fall" style="animation-duration:11.1s;animation-delay:-4.0s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.89" transform="scale(0.57)"/></g></g>
+<g transform="translate(337,0)"><g class="fall" style="animation-duration:7.4s;animation-delay:-4.9s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.65" transform="scale(0.65)"/></g></g>
+<g transform="translate(319,0)"><g class="fall" style="animation-duration:10.6s;animation-delay:-2.0s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.90" transform="scale(0.55)"/></g></g>
+<g transform="translate(974,0)"><g class="fall" style="animation-duration:11.4s;animation-delay:-10.4s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.63" transform="scale(0.78)"/></g></g>
+<g transform="translate(97,0)"><g class="fall" style="animation-duration:13.5s;animation-delay:-5.6s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.81" transform="scale(0.65)"/></g></g>
+<g transform="translate(343,0)"><g class="fall" style="animation-duration:7.3s;animation-delay:-6.8s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.72" transform="scale(0.45)"/></g></g>
+<g transform="translate(338,0)"><g class="fall" style="animation-duration:8.8s;animation-delay:-6.5s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.81" transform="scale(0.66)"/></g></g>
+<g transform="translate(361,0)"><g class="fall" style="animation-duration:10.9s;animation-delay:-4.3s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.58" transform="scale(0.47)"/></g></g>
+<g transform="translate(51,24)"><g class="pop" style="animation-delay:0.00s;transform-origin:127.5px 48.0px">
+<g class="float" style="animation-delay:0.0s">
+<rect width="255" height="96" rx="14" fill="url(#box)" stroke="#f7a8c4" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect width="255" height="96" rx="14" fill="none" stroke="#f7a8c4" stroke-width="2.5" class="run" pathLength="600" style="animation-delay:0.0s"/>
+<use xlink:href="#bl0" transform="translate(30,48.0) scale(0.9)"/>
+<text x="141.5" y="50.0" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="2" fill="#f7a8c4">Java</text>
+<text x="141.5" y="74.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#b9a6d8">LANGUAGE</text>
+</g></g></g><g transform="translate(332,24)"><g class="pop" style="animation-delay:0.15s;transform-origin:127.5px 48.0px">
+<g class="float" style="animation-delay:-0.5s">
+<rect width="255" height="96" rx="14" fill="url(#box)" stroke="#c8a2ff" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect width="255" height="96" rx="14" fill="none" stroke="#c8a2ff" stroke-width="2.5" class="run" pathLength="600" style="animation-delay:-0.5s"/>
+<use xlink:href="#bl1" transform="translate(30,48.0) scale(0.9)"/>
+<text x="141.5" y="50.0" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="2" fill="#c8a2ff">Python</text>
+<text x="141.5" y="74.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#b9a6d8">LANGUAGE</text>
+</g></g></g><g transform="translate(613,24)"><g class="pop" style="animation-delay:0.30s;transform-origin:127.5px 48.0px">
+<g class="float" style="animation-delay:-1.0s">
+<rect width="255" height="96" rx="14" fill="url(#box)" stroke="#8fe3d8" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect width="255" height="96" rx="14" fill="none" stroke="#8fe3d8" stroke-width="2.5" class="run" pathLength="600" style="animation-delay:-1.0s"/>
+<use xlink:href="#bl2" transform="translate(30,48.0) scale(0.9)"/>
+<text x="141.5" y="50.0" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="2" fill="#8fe3d8">C</text>
+<text x="141.5" y="74.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#b9a6d8">LANGUAGE</text>
+</g></g></g><g transform="translate(894,24)"><g class="pop" style="animation-delay:0.45s;transform-origin:127.5px 48.0px">
+<g class="float" style="animation-delay:-1.5s">
+<rect width="255" height="96" rx="14" fill="url(#box)" stroke="#f7a8c4" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect width="255" height="96" rx="14" fill="none" stroke="#f7a8c4" stroke-width="2.5" class="run" pathLength="600" style="animation-delay:-1.5s"/>
+<use xlink:href="#bl0" transform="translate(30,48.0) scale(0.9)"/>
+<text x="141.5" y="50.0" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="2" fill="#f7a8c4">C++</text>
+<text x="141.5" y="74.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#b9a6d8">LANGUAGE</text>
+</g></g></g><g transform="translate(51,150)"><g class="pop" style="animation-delay:0.60s;transform-origin:127.5px 48.0px">
+<g class="float" style="animation-delay:-2.0s">
+<rect width="255" height="96" rx="14" fill="url(#box)" stroke="#c8a2ff" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect width="255" height="96" rx="14" fill="none" stroke="#c8a2ff" stroke-width="2.5" class="run" pathLength="600" style="animation-delay:-2.0s"/>
+<use xlink:href="#bl1" transform="translate(30,48.0) scale(0.9)"/>
+<text x="141.5" y="50.0" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="2" fill="#c8a2ff">Svelte</text>
+<text x="141.5" y="74.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#b9a6d8">FRAMEWORK</text>
+</g></g></g><g transform="translate(332,150)"><g class="pop" style="animation-delay:0.75s;transform-origin:127.5px 48.0px">
+<g class="float" style="animation-delay:-2.5s">
+<rect width="255" height="96" rx="14" fill="url(#box)" stroke="#8fe3d8" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect width="255" height="96" rx="14" fill="none" stroke="#8fe3d8" stroke-width="2.5" class="run" pathLength="600" style="animation-delay:-2.5s"/>
+<use xlink:href="#bl2" transform="translate(30,48.0) scale(0.9)"/>
+<text x="141.5" y="50.0" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="2" fill="#8fe3d8">React</text>
+<text x="141.5" y="74.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#b9a6d8">LIBRARY</text>
+</g></g></g><g transform="translate(613,150)"><g class="pop" style="animation-delay:0.90s;transform-origin:127.5px 48.0px">
+<g class="float" style="animation-delay:-3.0s">
+<rect width="255" height="96" rx="14" fill="url(#box)" stroke="#f7a8c4" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect width="255" height="96" rx="14" fill="none" stroke="#f7a8c4" stroke-width="2.5" class="run" pathLength="600" style="animation-delay:-3.0s"/>
+<use xlink:href="#bl0" transform="translate(30,48.0) scale(0.9)"/>
+<text x="141.5" y="50.0" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="2" fill="#f7a8c4">Django</text>
+<text x="141.5" y="74.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#b9a6d8">FRAMEWORK</text>
+</g></g></g><g transform="translate(894,150)"><g class="pop" style="animation-delay:1.05s;transform-origin:127.5px 48.0px">
+<g class="float" style="animation-delay:-3.5s">
+<rect width="255" height="96" rx="14" fill="url(#box)" stroke="#c8a2ff" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect width="255" height="96" rx="14" fill="none" stroke="#c8a2ff" stroke-width="2.5" class="run" pathLength="600" style="animation-delay:-3.5s"/>
+<use xlink:href="#bl1" transform="translate(30,48.0) scale(0.9)"/>
+<text x="141.5" y="50.0" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="2" fill="#c8a2ff">Flutter</text>
+<text x="141.5" y="74.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#b9a6d8">FRAMEWORK</text>
+</g></g></g></svg>

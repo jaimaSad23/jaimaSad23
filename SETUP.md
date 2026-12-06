@@ -1,12 +1,19 @@
-# Butterfly Mansion — installation
+# 🦋 Setup: Jaima Islam's Wisteria Mansion profile
 
-1. Create a public repository named exactly after your GitHub username, with a README.
-2. Clone it using GitHub Desktop (File > Clone repository) and open the local folder.
-3. Extract this ZIP. Copy the contents of the extracted `Butterfly_Mansion_Jaima` folder into the cloned repository root. Include the hidden `.github` folder; do not copy the surrounding folder itself. If you already have a README, back it up before replacing it.
-4. In GitHub Desktop, review the changes, commit them, then push origin.
-5. Open the repository on github.com, go to Actions > Butterfly contribution animation > Run workflow. If Actions is disabled, enable it. The workflow updates the contribution calendar daily. If git push is denied, check Settings > Actions > General and your branch rules; allow the workflow to write to the repository. No personal access token is required for the intended public-data workflow.
-6. Edit README.md to personalize your biography, skill badges and project links.
+1. **Make your profile repo.** On GitHub, create a **public** repository named exactly `jaimsad23`, so it's `github.com/jaimsad23/jaimsad23`. GitHub shows its README on your profile.
+2. **Upload everything** in this folder, keeping its layout:
+   ```
+   README.md
+   assets/  (header, divider, title-skills, skills, title-missions, missions, title-garden, footer .svg)
+   .github/workflows/snake.yml
+   ```
+   Easiest way: in the repo click **Add file → Upload files** and drag the files in. The `.github` folder is hidden on some computers. If it doesn't upload, click **Add file → Create new file**, name it `.github/workflows/snake.yml`, and paste in the file's contents.
+3. **Start the contribution animation.** Go to the repo's **Actions** tab → *Generate Kocho contribution animation* → **Run workflow**. It creates an `output` branch with `snake-kocho.svg` and refreshes every 12 hours.
+   If it fails with a permission error: Settings → Actions → General → Workflow permissions → **Read and write**.
+4. **Customize.**
+   - Skill icons: edit the `i=` list in the two skillicons URLs (all names: https://skillicons.dev).
+   - Typing lines: edit the `lines=` part (use `+` for spaces, `;` between lines).
 
-The original butterfly/petal GIF is local and loops without scripts. SVG divider and calendar use SMIL animation, which may be static on some viewers. GitHub's surrounding interface and native contribution graph cannot be restyled by a README. The calendar uses the contribution data available to the workflow token; private contributions may be omitted. No official anime artwork is included. This package has not been deployed to a live GitHub account.
+**Palette:** sakura pink `#f7a8c4` · lavender `#c8a2ff` · violet `#8e5bd6` · teal `#8fe3d8` · night `#1b0f2e`
 
-To edit or regenerate the animated banner, open scripts/make_banner.py and edit NAME, TITLE or TAGLINE. Install Pillow with `python -m pip install pillow` and run `python scripts/make_banner.py`. This is optional: the GIF is already included.
+*Tip:* if a stats card ever shows an error, the public `github-readme-stats` server is rate-limited; deploy your own copy on Vercel (one click from its GitHub page) and swap the domain.
