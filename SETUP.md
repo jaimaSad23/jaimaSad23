@@ -1,6 +1,6 @@
 # 🦋 Setup: Jaima Islam's Wisteria Mansion profile
 
-1. **Make your profile repo.** On GitHub, create a **public** repository named exactly `jaimsad23`, so it's `github.com/jaimsad23/jaimsad23`. GitHub shows its README on your profile.
+1. **Make your profile repo.** On GitHub, create a **public** repository named exactly `jaimaSad23`, so it's `github.com/jaimaSad23/jaimaSad23`. GitHub shows its README on your profile.
 2. **Upload everything** in this folder, keeping its layout:
    ```
    README.md

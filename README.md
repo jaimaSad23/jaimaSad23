@@ -7,27 +7,15 @@
 </a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=jaimsad23&label=Mansion%20visitors&color=8e5bd6&style=for-the-badge" alt="Profile views"/>
-  <a href="https://github.com/jaimsad23?tab=followers"><img src="https://img.shields.io/github/followers/jaimsad23?label=Followers&style=for-the-badge&color=f7a8c4&labelColor=1b0f2e" alt="Followers"/></a>
-  <a href="https://github.com/jaimsad23?tab=repositories"><img src="https://img.shields.io/github/stars/jaimsad23?label=Stars&style=for-the-badge&color=8fe3d8&labelColor=1b0f2e" alt="Stars"/></a>
+  <img src="https://komarev.com/ghpvc/?username=jaimaSad23&label=Mansion%20visitors&color=8e5bd6&style=for-the-badge" alt="Profile views"/>
+  <a href="https://github.com/jaimaSad23?tab=followers"><img src="https://img.shields.io/github/followers/jaimaSad23?label=Followers&style=for-the-badge&color=f7a8c4&labelColor=1b0f2e" alt="Followers"/></a>
+  <a href="https://github.com/jaimaSad23?tab=repositories"><img src="https://img.shields.io/github/stars/jaimaSad23?label=Stars&style=for-the-badge&color=8fe3d8&labelColor=1b0f2e" alt="Stars"/></a>
 </p>
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🌸 About Me
-
-```yaml
-# 藤の屋敷 · Wisteria Mansion — member record
-name:        Jaima Islam
-role:        Student · Learner · Building Projects
-currently:   Learning something new every day   # edit me
-ask_me_about: Your favourite topics              # edit me
-motto:       Gentle like a flower, precise like a sting
-```
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <img src="./assets/title-skills.svg" width="100%" alt="Wielded Skills"/>
 
@@ -48,12 +36,12 @@ motto:       Gentle like a flower, precise like a sting
 ## 📜 Training Records
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jaimsad23&show_icons=true&bg_color=1b0f2e&title_color=f7a8c4&text_color=e9dcff&icon_color=8fe3d8&border_color=8e5bd6&ring_color=c8a2ff&custom_title=Wisteria%20Mansion%20Records" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaimsad23&layout=compact&bg_color=1b0f2e&title_color=f7a8c4&text_color=e9dcff&border_color=8e5bd6&custom_title=Breathing%20Styles%20(Languages)" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jaimaSad23&show_icons=true&bg_color=1b0f2e&title_color=f7a8c4&text_color=e9dcff&icon_color=8fe3d8&border_color=8e5bd6&ring_color=c8a2ff&custom_title=Wisteria%20Mansion%20Records" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaimaSad23&layout=compact&bg_color=1b0f2e&title_color=f7a8c4&text_color=e9dcff&border_color=8e5bd6&custom_title=Breathing%20Styles%20(Languages)" alt="Top languages"/>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=jaimsad23&background=1B0F2E&border=8E5BD6&stroke=8E5BD6&ring=F7A8C4&fire=8FE3D8&currStreakNum=F7A8C4&sideNums=C8A2FF&currStreakLabel=F7A8C4&sideLabels=E9DCFF&dates=9A86B8" alt="Training streak"/>
+  <img src="https://streak-stats.demolab.com?user=jaimaSad23&background=1B0F2E&border=8E5BD6&stroke=8E5BD6&ring=F7A8C4&fire=8FE3D8&currStreakNum=F7A8C4&sideNums=C8A2FF&currStreakLabel=F7A8C4&sideLabels=E9DCFF&dates=9A86B8" alt="Training streak"/>
 </div>
 
 
@@ -62,11 +50,11 @@ motto:       Gentle like a flower, precise like a sting
 <img src="./assets/title-garden.svg" width="100%" alt="View My Contribution Garden"/>
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/jaimsad23/jaimsad23/output/snake-kocho.svg" alt="Contribution garden animation"/>
+  <img width="100%" src="https://raw.githubusercontent.com/jaimaSad23/jaimaSad23/output/snake-kocho.svg" alt="Contribution garden animation"/>
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jaimsad23&bg_color=1b0f2e&color=e9dcff&line=f7a8c4&point=8fe3d8&area=true&area_color=8e5bd6&title_color=f7a8c4&hide_border=false&border_color=8e5bd6&custom_title=Daily%20Training%20Log" alt="Activity graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jaimaSad23&bg_color=1b0f2e&color=e9dcff&line=f7a8c4&point=8fe3d8&area=true&area_color=8e5bd6&title_color=f7a8c4&hide_border=false&border_color=8e5bd6&custom_title=Daily%20Training%20Log" alt="Activity graph"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -74,7 +62,7 @@ motto:       Gentle like a flower, precise like a sting
 ## 🌐 Send a Butterfly
 
 <div align="center">
-  <a href="https://github.com/jaimsad23"><img src="https://img.shields.io/badge/GitHub-1b0f2e?style=for-the-badge&logo=github&logoColor=f7a8c4" alt="GitHub"/></a>
+  <a href="https://github.com/jaimaSad23"><img src="https://img.shields.io/badge/GitHub-1b0f2e?style=for-the-badge&logo=github&logoColor=f7a8c4" alt="GitHub"/></a>
   <!-- Add your own links, e.g. LinkedIn or email:
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-1b0f2e?style=for-the-badge&logo=linkedin&logoColor=c8a2ff" alt="LinkedIn"/></a>
   <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-1b0f2e?style=for-the-badge&logo=gmail&logoColor=8fe3d8" alt="Email"/></a>
