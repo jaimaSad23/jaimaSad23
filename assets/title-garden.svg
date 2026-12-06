@@ -43,8 +43,8 @@
 <g transform="translate(1143,0)"><g class="fall" style="animation-duration:7.9s;animation-delay:-6.5s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.83" transform="scale(0.60)"/></g></g>
 <g transform="translate(278,0)"><g class="fall" style="animation-duration:13.3s;animation-delay:-6.5s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.93" transform="scale(0.41)"/></g></g>
 <g transform="translate(818,0)"><g class="fall" style="animation-duration:9.8s;animation-delay:-7.2s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.68" transform="scale(0.57)"/></g></g>
-<g transform="translate(196,50)"><g class="spin"><use xlink:href="#bl"/></g></g>
-<g transform="translate(1004,50)"><g class="spin"><use xlink:href="#bl2"/></g></g>
-<line x1="40" y1="50" x2="170" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
-<line x1="1030" y1="50" x2="1160" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
-<g class="pop" style="transform-origin:600px 50px"><text x="600" y="61" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="5" fill="url(#shimmer)">VIEW MY CONTRIBUTION GARDEN</text></g></svg>
+<g transform="translate(175,50)"><g class="spin"><use xlink:href="#bl"/></g></g>
+<g transform="translate(1025,50)"><g class="spin"><use xlink:href="#bl2"/></g></g>
+<line x1="35" y1="50" x2="150" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
+<line x1="1050" y1="50" x2="1165" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
+<g class="pop" style="transform-origin:600px 50px"><text x="600" y="61" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="5" textLength="780" lengthAdjust="spacingAndGlyphs" fill="url(#shimmer)">VIEW MY CONTRIBUTION GARDEN</text></g></svg>

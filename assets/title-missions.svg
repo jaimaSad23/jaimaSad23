@@ -43,8 +43,8 @@
 <g transform="translate(282,0)"><g class="fall" style="animation-duration:12.3s;animation-delay:-2.8s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.75" transform="scale(0.66)"/></g></g>
 <g transform="translate(459,0)"><g class="fall" style="animation-duration:10.4s;animation-delay:-7.1s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.80" transform="scale(0.71)"/></g></g>
 <g transform="translate(238,0)"><g class="fall" style="animation-duration:11.2s;animation-delay:-3.7s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.67" transform="scale(0.66)"/></g></g>
-<g transform="translate(317,50)"><g class="spin"><use xlink:href="#bl"/></g></g>
-<g transform="translate(883,50)"><g class="spin"><use xlink:href="#bl2"/></g></g>
-<line x1="107" y1="50" x2="292" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
-<line x1="908" y1="50" x2="1093" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
-<g class="pop" style="transform-origin:600px 50px"><text x="600" y="61" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="5" fill="url(#shimmer)">COMPLETED MISSIONS</text></g></svg>
+<g transform="translate(265,50)"><g class="spin"><use xlink:href="#bl"/></g></g>
+<g transform="translate(935,50)"><g class="spin"><use xlink:href="#bl2"/></g></g>
+<line x1="55" y1="50" x2="240" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
+<line x1="960" y1="50" x2="1145" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
+<g class="pop" style="transform-origin:600px 50px"><text x="600" y="61" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="5" textLength="600" lengthAdjust="spacingAndGlyphs" fill="url(#shimmer)">COMPLETED MISSIONS</text></g></svg>

@@ -4,6 +4,8 @@ import datetime as dt
 import re
 from html.parser import HTMLParser
 import os
+import time
+from urllib.error import HTTPError, URLError
 from collections import Counter
 from html import escape
 from pathlib import Path
@@ -24,10 +26,14 @@ def label(x, y, value, color="#e9dcff", size=12):
     return f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}">{escape(str(value))}</text>'
 
 
+def utc_date():
+    return dt.datetime.now(dt.timezone.utc).date().isoformat()
+
+
 def render(user, repos, languages, initial=False):
     stats = [("Public repositories", len(repos)), ("Stars received", sum(r["stargazers_count"] for r in repos)), ("Forks received", "—" if initial else sum(r["forks_count"] for r in repos)), ("Followers", user["followers"])]
     body = "".join(label(25, 65 + i*28, k) + label(330, 65 + i*28, v, "#8fe3d8", 14) for i, (k,v) in enumerate(stats))
-    if initial: body += label(25, 185, "Public profile snapshot · Dec 6, 2026", "#c8a2ff", 10)
+    body += label(25, 185, "Public profile snapshot · Dec 6, 2026" if initial else "GitHub public data · Updated " + utc_date() + " UTC", "#c8a2ff", 10)
     first = card("Wisteria Mansion Records", body)
     total = sum(languages.values())
     top = languages.most_common(5)
@@ -44,17 +50,37 @@ def render(user, repos, languages, initial=False):
         lx, ly = 25+col*205, 82+row*29
         body += f'<circle cx="{lx+5}" cy="{ly-4}" r="4" fill="{color}"/>' + label(lx+16, ly, f"{name[:19]} {value/total:.1%}", size=11)
     if not top: body = label(25, 85, "No public language data available.")
-    body += label(25, 181, "Primary languages by repo count (initial snapshot)" if initial else "Language bytes in public, non-fork repositories", "#c8a2ff", 10)
+    body += label(25, 176, "Primary languages by repo count (initial snapshot)" if initial else "Language bytes in public, non-fork repositories", "#c8a2ff", 10)
+    if not initial: body += label(25, 190, "Updated " + utc_date() + " UTC", "#c8a2ff", 9)
     return first, card("Top Languages", body)
+
+
+def fetch(request):
+    """Retry temporary GitHub/network failures, without fabricating data."""
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=40) as response:
+                return response.read()
+        except HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+        except (URLError, TimeoutError):
+            if attempt == 2:
+                raise
+        time.sleep(2 ** attempt)
 
 
 def api(path):
     headers = {"Accept":"application/vnd.github+json", "User-Agent":"wisteria-profile-stats", "X-GitHub-Api-Version":"2022-11-28"}
     token = os.getenv("GITHUB_TOKEN")
-    if token: headers["Authorization"] = "Bearer " + token
-    with urlopen(Request("https://api.github.com"+path, headers=headers), timeout=40) as response:
-        return json.load(response)
-
+    if token:
+        try:
+            return json.loads(fetch(Request("https://api.github.com"+path, headers={**headers, "Authorization":"Bearer "+token})))
+        except HTTPError as exc:
+            if exc.code not in (401, 403, 404):
+                raise
+            print(f"Authenticated public REST request returned HTTP {exc.code}; retrying without a token.")
+    return json.loads(fetch(Request("https://api.github.com"+path, headers=headers)))
 
 
 def activity_card(days):
@@ -89,9 +115,11 @@ def activity_card(days):
 class CalendarParser(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.cells = {}; self.tips = {}; self.tip = None
+        self.cells = {}; self.tips = {}; self.direct = {}; self.tip = None
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if a.get('data-date') and str(a.get('data-count', '')).isdigit():
+            self.direct[a['data-date']] = int(a['data-count'])
         if a.get('data-date') and a.get('id'):
             self.cells[a['id']] = a['data-date']
         if tag == 'tool-tip' and a.get('for'):
@@ -101,7 +129,7 @@ class CalendarParser(HTMLParser):
     def handle_endtag(self, tag):
         if tag == 'tool-tip': self.tip = None
     def counts(self):
-        result = {}
+        result = dict(self.direct)
         for key, date in self.cells.items():
             match = re.search(r'(No|[0-9,]+) contributions?\b', self.tips.get(key,''), re.I)
             if match:
@@ -120,9 +148,9 @@ def get_calendar(username):
                 user(login:$login) { contributionsCollection(from:$from,to:$to) {
                     contributionCalendar { weeks { contributionDays { date contributionCount } } }
                 } } }"""
-            variables = {'login':username, 'from':start.isoformat()+'T00:00:00Z', 'to':today.isoformat()+'T23:59:59Z'}
+            variables = {'login':username, 'from':start.isoformat()+'T00:00:00Z', 'to':dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
             req = Request('https://api.github.com/graphql', data=json.dumps({'query':query,'variables':variables}).encode(), headers={'Authorization':'Bearer '+token,'Content-Type':'application/json','User-Agent':'wisteria-profile-stats'})
-            with urlopen(req,timeout=40) as response: data=json.load(response)
+            data = json.loads(fetch(req))
             if data.get('errors'): raise RuntimeError(str(data['errors']))
             weeks=data['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
             days={d['date']:d['contributionCount'] for w in weeks for d in w['contributionDays'] if start.isoformat()<=d['date']<=today.isoformat()}
@@ -131,10 +159,10 @@ def get_calendar(username):
         except Exception as exc:
             print('GraphQL calendar unavailable; trying public profile:', exc)
     req=Request('https://github.com/users/'+quote(username,safe='')+'/contributions',headers={'User-Agent':'Mozilla/5.0','Accept-Language':'en-US,en;q=0.9'})
-    with urlopen(req,timeout=40) as response: html=response.read().decode('utf-8')
+    html = fetch(req).decode('utf-8')
     parser=CalendarParser(); parser.feed(html)
     days={k:v for k,v in parser.counts().items() if start.isoformat()<=k<=today.isoformat()}
-    if len(days)<29: raise RuntimeError('Incomplete public contribution calendar; keeping existing graph')
+    if len(days)!=30: raise RuntimeError(f'Expected 30 dated public contributions, received {len(days)}. Previous cards retained; rerun the workflow.')
     return days
 
 
@@ -154,14 +182,12 @@ def main():
         if not repo["fork"] and repo["size"]:
             owner, repo_name = repo["full_name"].split("/", 1)
             langs.update(api(f"/repos/{quote(owner,safe='')}/{quote(repo_name,safe='')}/languages"))
-    cards = render(user, repos, langs)
-    for filename, svg in zip(("mansion-records.svg", "language-records.svg"), cards):
+    # Collect all data before replacing any of the three existing cards.
+    # A failure must fail the workflow instead of reporting stale data as refreshed.
+    cards = (*render(user, repos, langs), activity_card(get_calendar(username)))
+    for filename, svg in zip(("mansion-records.svg", "language-records.svg", "activity-graph.svg"), cards):
         (ASSETS / filename).write_text(svg, encoding="utf-8")
-    try:
-        graph = activity_card(get_calendar(username))
-        (ASSETS / "activity-graph.svg").write_text(graph, encoding="utf-8")
-    except Exception as exc:
-        print(f"::warning::Activity graph refresh failed; previous graph retained: {exc}")
+    print(f"Refreshed all three cards for {username} using GitHub data.")
 
 
 if __name__ == "__main__":

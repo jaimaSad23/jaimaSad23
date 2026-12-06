@@ -43,8 +43,8 @@
 <g transform="translate(941,0)"><g class="fall" style="animation-duration:11.2s;animation-delay:-8.5s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.61" transform="scale(0.69)"/></g></g>
 <g transform="translate(869,0)"><g class="fall" style="animation-duration:11.5s;animation-delay:-0.5s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.80" transform="scale(0.73)"/></g></g>
 <g transform="translate(881,0)"><g class="fall" style="animation-duration:12.7s;animation-delay:-1.8s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.78" transform="scale(0.61)"/></g></g>
-<g transform="translate(371,50)"><g class="spin"><use xlink:href="#bl"/></g></g>
-<g transform="translate(829,50)"><g class="spin"><use xlink:href="#bl2"/></g></g>
-<line x1="161" y1="50" x2="346" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
-<line x1="854" y1="50" x2="1039" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
-<g class="pop" style="transform-origin:600px 50px"><text x="600" y="61" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="5" fill="url(#shimmer)">WIELDED SKILLS</text></g></svg>
+<g transform="translate(330,50)"><g class="spin"><use xlink:href="#bl"/></g></g>
+<g transform="translate(870,50)"><g class="spin"><use xlink:href="#bl2"/></g></g>
+<line x1="120" y1="50" x2="305" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
+<line x1="895" y1="50" x2="1080" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
+<g class="pop" style="transform-origin:600px 50px"><text x="600" y="61" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="5" textLength="470" lengthAdjust="spacingAndGlyphs" fill="url(#shimmer)">WIELDED SKILLS</text></g></svg>
