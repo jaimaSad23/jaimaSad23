@@ -18,7 +18,7 @@
 <img src="./assets/title-skills.svg" width="100%" alt="Wielded Skills"/>
 
 <div align="center">
-  <img src="./assets/skills.svg" width="100%" alt="Java, Python, C, C++, Svelte, React, Django, Flutter"/>
+  <img src="./assets/skills.svg" width="100%" alt="Java, Python, C, C++, Svelte, React, Django, Flutter, Dart, GDScript, Verilog, PostgreSQL"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -26,7 +26,7 @@
 <img src="./assets/title-missions.svg" width="100%" alt="Completed Missions"/>
 
 <div align="center">
-  <img src="./assets/missions.svg" width="100%" alt="CareLink · Verilog Assignment · 16-bit MIPS-inspired Processor · Resistor Calculator · MCU Energy Mode Analyzer"/>
+  <img src="./assets/missions.svg" width="100%" alt="CareLink · Verilog Assignment · 16-bit MIPS-inspired Processor · Resistor Calculator · MCU Energy Mode Analyzer · KERNIVEX · MCCIS Database Simulator · Vesperium · Skybound Arcane League"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>

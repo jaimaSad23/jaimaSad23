@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 570" width="1200" height="570"><style>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 1010" width="1200" height="1010"><style>
 .fall{animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
 .rise{animation-name:rise;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
 @keyframes fall{0%{transform:translate(0,-30px) rotate(0deg)}50%{transform:translate(-70px,285px) rotate(260deg)}100%{transform:translate(-140px,600px) rotate(560deg)}}
@@ -37,7 +37,7 @@
 </linearGradient><path id="petal" d="M0,-9 C6,-6 7,3 0,9 C-7,3 -6,-6 0,-9Z"/><g id="bfM" transform="scale(0.9)"><g><animateTransform attributeName="transform" type="scale" values="1 1;0.22 1;1 1" dur="0.45s" repeatCount="indefinite"/><path d="M0,0 C6,-18 28,-24 25,-6 C23,3 10,4 0,0Z" fill="url(#wViolet)"/><path d="M0,0 C11,2 21,9 14,19 C8,25 2,12 0,0Z" fill="url(#wViolet)" opacity="0.85"/><circle cx="16" cy="-9" r="2.2" fill="#fff" opacity="0.55"/></g><g transform="scale(-1,1)"><g><animateTransform attributeName="transform" type="scale" values="1 1;0.22 1;1 1" dur="0.45s" repeatCount="indefinite"/><path d="M0,0 C6,-18 28,-24 25,-6 C23,3 10,4 0,0Z" fill="url(#wViolet)"/><path d="M0,0 C11,2 21,9 14,19 C8,25 2,12 0,0Z" fill="url(#wViolet)" opacity="0.85"/><circle cx="16" cy="-9" r="2.2" fill="#fff" opacity="0.55"/></g></g><ellipse rx="1.8" ry="9" fill="#1b0f2e" stroke="#fff" stroke-opacity="0.4" stroke-width="0.6"/><path d="M0,-8 C-2,-14 -5,-16 -7,-17 M0,-8 C2,-14 5,-16 7,-17" stroke="#fff" stroke-opacity="0.6" stroke-width="0.7" fill="none"/></g>
 <linearGradient id="mcard" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2d1747"/><stop offset="1" stop-color="#1b0f2e"/></linearGradient>
 <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="cards"><rect x="150" y="14" width="900" height="92" rx="14"/><rect x="150" y="124" width="900" height="92" rx="14"/><rect x="150" y="234" width="900" height="92" rx="14"/><rect x="150" y="344" width="900" height="92" rx="14"/><rect x="150" y="454" width="900" height="92" rx="14"/></clipPath></defs>
+<clipPath id="cards"><rect x="150" y="14" width="900" height="92" rx="14"/><rect x="150" y="124" width="900" height="92" rx="14"/><rect x="150" y="234" width="900" height="92" rx="14"/><rect x="150" y="344" width="900" height="92" rx="14"/><rect x="150" y="454" width="900" height="92" rx="14"/><rect x="150" y="564" width="900" height="92" rx="14"/><rect x="150" y="674" width="900" height="92" rx="14"/><rect x="150" y="784" width="900" height="92" rx="14"/><rect x="150" y="894" width="900" height="92" rx="14"/></clipPath></defs>
 <g transform="translate(220,0)"><g class="fall" style="animation-duration:13.3s;animation-delay:-3.6s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.87" transform="scale(0.41)"/></g></g>
 <g transform="translate(100,0)"><g class="fall" style="animation-duration:13.0s;animation-delay:-0.9s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.55" transform="scale(0.75)"/></g></g>
 <g transform="translate(1193,0)"><g class="fall" style="animation-duration:9.9s;animation-delay:-9.1s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.76" transform="scale(0.65)"/></g></g>
@@ -90,5 +90,37 @@
 <text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#c8a2ff">Python · Power consumption analysis</text>
 <g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#c8a2ff" fill-opacity="0.15" stroke="#c8a2ff" stroke-opacity="0.6"/>
 <text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#c8a2ff">✔ CLEARED</text></g>
+</g></g><g transform="translate(150,564)"><g class="slide" style="animation-delay:0.75s">
+<rect width="900" height="92" rx="14" fill="url(#mcard)" stroke="#8fe3d8" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="0" y="12" width="5" height="68" rx="2.5" fill="#8fe3d8"/>
+<g transform="translate(58,46.0)"><g class="pulse"><use xlink:href="#bfM"/></g></g>
+<text x="105" y="42.0" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="1" fill="#f6ecff">KERNIVEX</text>
+<text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#8fe3d8">C++20 · Win32 · Adaptive IPC runtime</text>
+<g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#8fe3d8" fill-opacity="0.15" stroke="#8fe3d8" stroke-opacity="0.6"/>
+<text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#8fe3d8">✔ CLEARED</text></g>
+</g></g><g transform="translate(150,674)"><g class="slide" style="animation-delay:0.90s">
+<rect width="900" height="92" rx="14" fill="url(#mcard)" stroke="#f7a8c4" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="0" y="12" width="5" height="68" rx="2.5" fill="#f7a8c4"/>
+<g transform="translate(58,46.0)"><g class="pulse"><use xlink:href="#bfM"/></g></g>
+<text x="105" y="42.0" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="1" fill="#f6ecff">MCCIS Database Simulator</text>
+<text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#f7a8c4">CSE311 · Database management system</text>
+<g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#f7a8c4" fill-opacity="0.15" stroke="#f7a8c4" stroke-opacity="0.6"/>
+<text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#f7a8c4">✔ CLEARED</text></g>
+</g></g><g transform="translate(150,784)"><g class="slide" style="animation-delay:1.05s">
+<rect width="900" height="92" rx="14" fill="url(#mcard)" stroke="#c8a2ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="0" y="12" width="5" height="68" rx="2.5" fill="#c8a2ff"/>
+<g transform="translate(58,46.0)"><g class="pulse"><use xlink:href="#bfM"/></g></g>
+<text x="105" y="42.0" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="1" fill="#f6ecff">Vesperium</text>
+<text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#c8a2ff">Flutter · Dart · Mystery-adventure game</text>
+<g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#c8a2ff" fill-opacity="0.15" stroke="#c8a2ff" stroke-opacity="0.6"/>
+<text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#c8a2ff">✔ CLEARED</text></g>
+</g></g><g transform="translate(150,894)"><g class="slide" style="animation-delay:1.20s">
+<rect width="900" height="92" rx="14" fill="url(#mcard)" stroke="#8fe3d8" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="0" y="12" width="5" height="68" rx="2.5" fill="#8fe3d8"/>
+<g transform="translate(58,46.0)"><g class="pulse"><use xlink:href="#bfM"/></g></g>
+<text x="105" y="42.0" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="1" fill="#f6ecff">Skybound Arcane League</text>
+<text x="105" y="68.0" font-family="Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#8fe3d8">GDScript · 3D fantasy sports game</text>
+<g transform="translate(790,46.0)"><rect x="-52" y="-15" width="104" height="30" rx="15" fill="#8fe3d8" fill-opacity="0.15" stroke="#8fe3d8" stroke-opacity="0.6"/>
+<text y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#8fe3d8">✔ CLEARED</text></g>
 </g></g>
-<g clip-path="url(#cards)"><rect class="sweep" x="0" y="0" width="160" height="570" fill="url(#glint)" transform="skewX(-20)"/></g></svg>
+<g clip-path="url(#cards)"><rect class="sweep" x="0" y="0" width="160" height="1010" fill="url(#glint)" transform="skewX(-20)"/></g></svg>
