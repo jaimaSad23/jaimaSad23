@@ -1,60 +1,19 @@
-<div align="center">
-
-<img src="./assets/header.svg" width="100%" alt="Jaima Islam — Student · Learner · Building Projects"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&weight=600&size=24&duration=3200&pause=1000&color=F7A8C4&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Jaima+Islam+%F0%9F%A6%8B;Welcome+to+my+Wisteria+Mansion+%F0%9F%8C%B8;Student+%C2%B7+Learner+%C2%B7+Builder;Hunting+bugs+one+commit+at+a+time+%F0%9F%90%9B" alt="Typing intro"/>
-</a>
-
-<p>
-  <a href="https://github.com/jaimaSad23?tab=followers"><img src="https://img.shields.io/github/followers/jaimaSad23?label=Mansion%20Followers&style=for-the-badge&color=f7a8c4&labelColor=1b0f2e" alt="Mansion Followers"/></a>
-</p>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-
-<img src="./assets/title-skills.svg" width="100%" alt="Wielded Skills"/>
-
-<div align="center">
-  <img src="./assets/skills.svg" width="100%" alt="Java, Python, C, C++, Svelte, React, Django, Flutter, Dart, GDScript, Verilog, PostgreSQL"/>
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<img src="./assets/title-missions.svg" width="100%" alt="Completed Missions"/>
-
-<div align="center">
-  <img src="./assets/missions.svg" width="100%" alt="CareLink · Verilog Assignment · 16-bit MIPS-inspired Processor · Resistor Calculator · MCU Energy Mode Analyzer · KERNIVEX · MCCIS Database Simulator · Vesperium · Skybound Arcane League"/>
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<img src="./assets/title-training.svg" width="100%" alt="Training Records"/>
-
-<div align="center">
-  <img height="170" src="./assets/mansion-records.svg" alt="GitHub stats"/>
-  <img height="170" src="./assets/language-records.svg" alt="Top languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=jaimaSad23&background=1B0F2E&border=8E5BD6&stroke=8E5BD6&ring=F7A8C4&fire=8FE3D8&currStreakNum=F7A8C4&sideNums=C8A2FF&currStreakLabel=F7A8C4&sideLabels=E9DCFF&dates=9A86B8" alt="Training streak"/>
-</div>
-
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<img src="./assets/title-garden.svg" width="100%" alt="View My Contribution Garden"/>
-
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/jaimaSad23/jaimaSad23/output/snake-kocho.svg" alt="Contribution garden animation"/>
-</div>
-
-<div align="center">
-  <img width="100%" src="./assets/activity-graph.svg" alt="Activity graph"/>
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<img src="./assets/footer.svg" width="100%" alt="Even the smallest wing can carry great strength. Thank you for visiting my mansion."/>
+<div align="center"><img src="./assets/header.svg" width="100%" align="top" alt="Jaima Islam — Student · Learner · Building"
+/><img src="./assets/gap.svg" width="100%" align="top" alt=""
+/><img src="./assets/about.svg" width="100%" align="top" alt="Undergraduate student of Computer Science and Engineering. 100% Scholarship Holder. Undergraduate Teaching Assistant at North South University."
+/><img src="./assets/gap.svg" width="100%" align="top" alt=""
+/><img src="./assets/skills.svg" width="100%" align="top" alt="Java, Python, C, C++, Dart, GDScript, Verilog, PostgreSQL, Svelte, React, Django, Flutter"
+/><img src="./assets/gap.svg" width="100%" align="top" alt=""
+/><img src="./assets/missions.svg" width="100%" align="top" alt="CareLink · KERNIVEX · Missile Command and Control Information System · Vesperium · Skybound Arcane League · 16-bit MIPS-inspired Processor · Verilog Assignment · MCU Energy Mode Analyzer · Resistor Calculator"
+/><img src="./assets/gap.svg" width="100%" align="top" alt=""
+/><img src="./assets/title-training.svg" width="100%" align="top" alt="Training Records"
+/><img src="./assets/mansion-records.svg" width="50%" align="top" alt="GitHub stats"
+/><img src="./assets/language-records.svg" width="50%" align="top" alt="Top languages"
+/><img src="https://streak-stats.demolab.com?user=jaimaSad23&background=120A21&hide_border=false&border=120A21&border_radius=0&card_width=1200&card_height=230&stroke=8E5BD6&ring=F7A8C4&fire=E3A6E8&currStreakNum=F7A8C4&sideNums=C8A2FF&currStreakLabel=F7A8C4&sideLabels=E9DCFF&dates=9A86B8" width="100%" align="top" alt="Training streak"
+/><img src="./assets/gap.svg" width="100%" align="top" alt=""
+/><img src="./assets/title-garden.svg" width="100%" align="top" alt="Contribution Garden"
+/><img src="https://raw.githubusercontent.com/jaimaSad23/jaimaSad23/output/snake-kocho.svg" width="100%" align="top" alt="Contribution garden animation"
+/><img src="./assets/activity-graph.svg" width="100%" align="top" alt="Activity graph"
+/><img src="./assets/gap.svg" width="100%" align="top" alt=""
+/><img src="./assets/footer.svg" width="100%" align="top" alt="Even the smallest wing can carry great strength. Thank you for visiting my mansion."
+/></div>

@@ -9,17 +9,21 @@ from urllib.error import HTTPError, URLError
 from collections import Counter
 from html import escape
 from pathlib import Path
+from decor import decorate
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
-COLORS = ["#f7a8c4", "#c8a2ff", "#8fe3d8", "#8e5bd6", "#e9dcff", "#c47bd6"]
+COLORS = ["#f7a8c4", "#c8a2ff", "#e3a6e8", "#8e5bd6", "#e9dcff", "#c47bd6"]
 
 
 def card(title, content):
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="450" height="200" viewBox="0 0 450 200" role="img" aria-label="{escape(title, quote=True)}">
-<rect x="1" y="1" width="448" height="198" rx="10" fill="#1b0f2e" stroke="#8e5bd6"/>
-<g font-family="Verdana, Arial, sans-serif"><text x="23" y="31" fill="#f7a8c4" font-size="17" font-weight="bold">{escape(title)}</text>{content}</g></svg>'''
+    # Two half-width cards that meet edge to edge on the profile's dark background.
+    x = 10 if title == "Top Languages" else 32
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="600" height="264" viewBox="0 0 600 264" role="img" aria-label="{escape(title, quote=True)}">
+<rect width="600" height="264" fill="#120a21"/>
+<rect x="{x}" y="8" width="558" height="248" rx="18" fill="#1e1036" stroke="#8e5bd6" stroke-opacity=".45" stroke-width="1.5"/>
+<g transform="translate({x + 9},12) scale(1.2)" font-family="Verdana, Arial, sans-serif"><text x="23" y="31" fill="#f7a8c4" font-size="17" font-weight="bold">{escape(title)}</text>{content}</g></svg>'''
 
 
 def label(x, y, value, color="#e9dcff", size=12):
@@ -32,7 +36,7 @@ def utc_date():
 
 def render(user, repos, languages, initial=False):
     stats = [("Public repositories", len(repos)), ("Stars received", sum(r["stargazers_count"] for r in repos)), ("Forks received", "—" if initial else sum(r["forks_count"] for r in repos)), ("Followers", user["followers"])]
-    body = "".join(label(25, 65 + i*28, k) + label(330, 65 + i*28, v, "#8fe3d8", 14) for i, (k,v) in enumerate(stats))
+    body = "".join(label(25, 65 + i*28, k) + label(330, 65 + i*28, v, "#e3a6e8", 14) for i, (k,v) in enumerate(stats))
     body += label(25, 185, "Public profile snapshot · Dec 6, 2026" if initial else "GitHub public data · Updated " + utc_date() + " UTC", "#c8a2ff", 10)
     first = card("Wisteria Mansion Records", body)
     total = sum(languages.values())
@@ -96,7 +100,7 @@ def activity_card(days):
     points = [(x(i), y(v)) for i, (_,v) in enumerate(days)]
     line = ' '.join(f'{a:.1f},{b:.1f}' for a,b in points)
     area = f'{left},{baseline} {line} {right},{baseline}'
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" role="img" aria-label="Daily Training Log: GitHub contributions over 30 days">', '<rect x="1" y="1" width="898" height="274" rx="12" fill="#1b0f2e" stroke="#8e5bd6"/>', '<g font-family="Verdana, Arial, sans-serif">', label(25,32,"Daily Training Log", "#f7a8c4", 19),label(25,54,f"Last {len(days)} days · {sum(v for _,v in days)} contributions", "#c8a2ff", 11)]
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" role="img" aria-label="Daily Training Log: GitHub contributions over 30 days">', '<rect width="900" height="276" fill="#120a21"/><rect x="24" y="6" width="852" height="264" rx="14" fill="#1e1036" stroke="#8e5bd6" stroke-opacity=".45"/>', '<g transform="translate(27,8) scale(.94)" font-family="Verdana, Arial, sans-serif">', label(25,32,"Daily Training Log", "#f7a8c4", 19),label(25,54,f"Last {len(days)} days · {sum(v for _,v in days)} contributions", "#c8a2ff", 11)]
     for i in range(5):
         value=top*i//4
         yy=y(value)
@@ -104,7 +108,7 @@ def activity_card(days):
     parts += [f'<polygon points="{area}" fill="#8e5bd6" opacity=".25"/>',f'<polyline points="{line}" fill="none" stroke="#f7a8c4" stroke-width="2.5" stroke-linejoin="round"/>']
     for i, (day,v) in enumerate(days):
         a,b=points[i]
-        parts += [f'<circle cx="{a:.1f}" cy="{b:.1f}" r="3" fill="#8fe3d8"><title>{day}: {v} contributions</title></circle>']
+        parts += [f'<circle cx="{a:.1f}" cy="{b:.1f}" r="3" fill="#e3a6e8"><title>{day}: {v} contributions</title></circle>']
         if i in {0,7,14,21,len(days)-1}:
             anchor = 'start' if i==0 else 'end' if i==len(days)-1 else 'middle'
             parts += [f'<text x="{a:.1f}" y="237" text-anchor="{anchor}" fill="#e9dcff" font-size="11">{dt.date.fromisoformat(day).strftime("%b %d")}</text>']
@@ -186,7 +190,7 @@ def main():
     # A failure must fail the workflow instead of reporting stale data as refreshed.
     cards = (*render(user, repos, langs), activity_card(get_calendar(username)))
     for filename, svg in zip(("mansion-records.svg", "language-records.svg", "activity-graph.svg"), cards):
-        (ASSETS / filename).write_text(svg, encoding="utf-8")
+        (ASSETS / filename).write_text(decorate(svg, filename), encoding="utf-8")
     print(f"Refreshed all three cards for {username} using GitHub data.")
 
 

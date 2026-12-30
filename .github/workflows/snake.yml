@@ -14,12 +14,27 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - name: Generate the animated grid (Kocho palette)
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake-kocho.svg?palette=github-dark&color_snake=#c8a2ff&color_dots=#21122f,#5b2a6e,#8e5bd6,#c47bd6,#f7a8c4
+
+      - name: Paint the page background behind the snake
+        run: |
+          sudo python3 - <<'EOF'
+          import re
+          path = "dist/snake-kocho.svg"
+          svg = open(path, encoding="utf-8").read()
+          x, y, w, h = re.search(r'viewBox="([^"]+)"', svg).group(1).split()
+          rect = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#120a21"/>'
+          svg = re.sub(r"(<svg[^>]*>)", lambda m: m.group(1) + rect, svg, count=1)
+          open(path, "w", encoding="utf-8").write(svg)
+          EOF
+          sudo python3 scripts/decor.py dist/snake-kocho.svg
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4

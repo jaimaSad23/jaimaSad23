@@ -1,50 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 96" width="1200" height="96"><style>
-.fall{animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
-.rise{animation-name:rise;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
-@keyframes fall{0%{transform:translate(0,-30px) rotate(0deg)}50%{transform:translate(-70px,48px) rotate(260deg)}100%{transform:translate(-140px,126px) rotate(560deg)}}
-@keyframes rise{0%{transform:translate(0,116px) rotate(0deg);opacity:0}20%{opacity:1}100%{transform:translate(40px,-20px) rotate(300deg);opacity:0}}
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="Contribution Garden"><style>
+.fall{animation:fall linear infinite}
+@keyframes fall{0%{transform:translate(0,-20px) rotate(0);opacity:0}12%{opacity:.85}85%{opacity:.7}100%{transform:translate(-90px,var(--h)) rotate(420deg);opacity:0}}
+.twinkle{animation:twinkle ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.1}to{opacity:.9}}
 .sway{animation:sway 6s ease-in-out infinite alternate}
 @keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
-.fade{opacity:0;animation:fade 1.6s ease-out forwards}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.glow{animation:glow 4s ease-in-out infinite alternate}
-@keyframes glow{from{opacity:.55}to{opacity:1}}
-.spin{animation:spin 24s linear infinite}
+.breathe{animation:breathe 5s ease-in-out infinite alternate}
+@keyframes breathe{from{opacity:.45}to{opacity:1}}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.trace{stroke-dasharray:90 910;animation:trace 6s linear infinite}
+@keyframes trace{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+.spin{animation:spin 18s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.pulse{animation:pulse 3.2s ease-in-out infinite}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
-</style><style>
-.float{animation:float 4s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.pop{opacity:0;animation:pop .9s cubic-bezier(.2,.9,.3,1.3) forwards}
-@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
-.slide{opacity:0;animation:slide 1s ease-out forwards}
-@keyframes slide{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:translateX(0)}}
-.run{stroke-dasharray:60 540;animation:run 4s linear infinite}
-@keyframes run{to{stroke-dashoffset:-600}}
-.sweep{animation:sweep 5s ease-in-out infinite}
-@keyframes sweep{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1300px)}}
-</style><defs>
-<linearGradient id="wPink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd6e7"/><stop offset="1" stop-color="#f7a8c4"/></linearGradient>
-<linearGradient id="wViolet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fe3d8"/><stop offset="0.6" stop-color="#c8a2ff"/><stop offset="1" stop-color="#8e5bd6"/></linearGradient>
-<linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
-  <stop offset="0" stop-color="#f7a8c4"/><stop offset="0.5" stop-color="#c8a2ff"/><stop offset="1" stop-color="#8fe3d8"/>
-  <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
-</linearGradient>
-<linearGradient id="shimmerLine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect">
-  <stop offset="0" stop-color="#f7a8c4"/><stop offset="0.5" stop-color="#c8a2ff"/><stop offset="1" stop-color="#8fe3d8"/>
-  <animateTransform attributeName="gradientTransform" type="translate" values="-600 0;600 0;-600 0" dur="8s" repeatCount="indefinite"/>
-</linearGradient><path id="petal" d="M0,-9 C6,-6 7,3 0,9 C-7,3 -6,-6 0,-9Z"/><g id="bl"><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(0)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(72)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(144)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(216)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#f7a8c4" opacity="0.9" transform="rotate(288)"/><circle r="3.5" fill="#ffe28a"/></g><g id="bl2"><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(0)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(72)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(144)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(216)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#c8a2ff" opacity="0.9" transform="rotate(288)"/><circle r="3.5" fill="#ffe28a"/></g></defs>
-<g transform="translate(681,0)"><g class="fall" style="animation-duration:7.1s;animation-delay:-0.4s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.59" transform="scale(0.51)"/></g></g>
-<g transform="translate(261,0)"><g class="fall" style="animation-duration:10.4s;animation-delay:-7.4s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.74" transform="scale(0.51)"/></g></g>
-<g transform="translate(142,0)"><g class="fall" style="animation-duration:13.3s;animation-delay:-2.6s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.56" transform="scale(0.79)"/></g></g>
-<g transform="translate(551,0)"><g class="fall" style="animation-duration:12.7s;animation-delay:-12.3s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.70" transform="scale(0.58)"/></g></g>
-<g transform="translate(1100,0)"><g class="fall" style="animation-duration:13.5s;animation-delay:-1.0s"><use xlink:href="#petal" fill="#8fe3d8" opacity="0.76" transform="scale(0.44)"/></g></g>
-<g transform="translate(1143,0)"><g class="fall" style="animation-duration:7.9s;animation-delay:-6.5s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.83" transform="scale(0.60)"/></g></g>
-<g transform="translate(278,0)"><g class="fall" style="animation-duration:13.3s;animation-delay:-6.5s"><use xlink:href="#petal" fill="#f7a8c4" opacity="0.93" transform="scale(0.41)"/></g></g>
-<g transform="translate(818,0)"><g class="fall" style="animation-duration:9.8s;animation-delay:-7.2s"><use xlink:href="#petal" fill="#c8a2ff" opacity="0.68" transform="scale(0.57)"/></g></g>
-<g transform="translate(175,50)"><g class="spin"><use xlink:href="#bl"/></g></g>
-<g transform="translate(1025,50)"><g class="spin"><use xlink:href="#bl2"/></g></g>
-<line x1="35" y1="50" x2="150" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
-<line x1="1050" y1="50" x2="1165" y2="50" stroke="url(#shimmerLine)" stroke-width="1.5"/>
-<g class="pop" style="transform-origin:600px 50px"><text x="600" y="61" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', 'Yu Mincho', 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="5" textLength="780" lengthAdjust="spacingAndGlyphs" fill="url(#shimmer)">VIEW MY CONTRIBUTION GARDEN</text></g></svg>
+.role{animation:role 12s ease-in-out infinite}
+@keyframes role{0%{opacity:0;transform:translateY(10px)}4%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><linearGradient id="bloom" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7a8c4"/><stop offset=".5" stop-color="#c8a2ff"/><stop offset="1" stop-color="#e3a6e8"/><animateTransform attributeName="gradientTransform" type="translate" values="-.35 0;.35 0;-.35 0" dur="7s" repeatCount="indefinite"/></linearGradient><radialGradient id="halo"><stop offset="0" stop-color="#b86fd0" stop-opacity=".5"/><stop offset="1" stop-color="#b86fd0" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="132" fill="#120a21"/><circle class="twinkle" cx="108" cy="112" r="1.7" fill="#f6ecff" style="animation-duration:2.8s;animation-delay:-1.6s"/><circle class="twinkle" cx="1103" cy="49" r="1.3" fill="#f7a8c4" style="animation-duration:2.2s;animation-delay:-1.0s"/><circle class="twinkle" cx="690" cy="46" r="1.6" fill="#c8a2ff" style="animation-duration:3.8s;animation-delay:-0.1s"/><circle class="twinkle" cx="432" cy="21" r="1.7" fill="#f6ecff" style="animation-duration:2.9s;animation-delay:-1.6s"/><circle class="twinkle" cx="170" cy="114" r="0.8" fill="#f6ecff" style="animation-duration:1.8s;animation-delay:-2.9s"/><circle class="twinkle" cx="831" cy="68" r="1.4" fill="#c8a2ff" style="animation-duration:3.0s;animation-delay:-2.0s"/><circle class="twinkle" cx="344" cy="113" r="1.4" fill="#c8a2ff" style="animation-duration:2.2s;animation-delay:-2.2s"/><circle class="twinkle" cx="240" cy="114" r="0.9" fill="#f6ecff" style="animation-duration:1.9s;animation-delay:-2.5s"/><circle class="twinkle" cx="234" cy="82" r="1.5" fill="#f6ecff" style="animation-duration:3.9s;animation-delay:-3.6s"/><circle class="twinkle" cx="265" cy="78" r="1.2" fill="#f7a8c4" style="animation-duration:2.8s;animation-delay:-1.7s"/><circle class="twinkle" cx="1129" cy="35" r="1.7" fill="#f6ecff" style="animation-duration:1.8s;animation-delay:-1.9s"/><circle class="twinkle" cx="945" cy="26" r="1.4" fill="#f7a8c4" style="animation-duration:2.2s;animation-delay:-0.5s"/><circle class="twinkle" cx="601" cy="69" r="1.1" fill="#f7a8c4" style="animation-duration:2.0s;animation-delay:-1.8s"/><circle class="twinkle" cx="651" cy="98" r="1.5" fill="#f6ecff" style="animation-duration:2.1s;animation-delay:-2.7s"/><g transform="translate(600,26) scale(0.75)"><g class="spin" fill="#e3a6e8"><ellipse cy="-9" rx="5" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(288)"/><circle r="3.5" fill="#ffe28a"/></g></g><text x="600" y="75" font-family="Georgia,'Noto Serif JP','Yu Mincho','Times New Roman',serif" font-size="38" fill="#f6ecff" text-anchor="middle" font-weight="700" letter-spacing="1">Contribution Garden</text><text x="600" y="101" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#e3a6e8" text-anchor="middle" letter-spacing="6">DAILY PRACTICE</text><rect x="120" y="62" width="170" height="2" rx="1" fill="#e3a6e8" opacity=".5"/><circle class="breathe" cx="302" cy="63" r="4" fill="#e3a6e8"/><rect x="910" y="62" width="170" height="2" rx="1" fill="#e3a6e8" opacity=".5"/><circle class="breathe" cx="898" cy="63" r="4" fill="#e3a6e8"/><g id="decor" transform="translate(0,0) scale(1.0)" aria-hidden="true"><style>
+.dfall{animation:dfall linear infinite}
+@keyframes dfall{0%{transform:translate(0,-24px) rotate(0deg);opacity:0}10%{opacity:.9}88%{opacity:.75}100%{transform:translate(-110px,var(--drop)) rotate(520deg);opacity:0}}
+.dflip{animation:dflip cubic-bezier(.45,0,.55,1) infinite alternate}
+.dsway{animation:dsway cubic-bezier(.45,0,.55,1) infinite alternate}
+@keyframes dsway{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+@keyframes dflip{from{transform:scaleX(1)}to{transform:scaleX(.25)}}
+@media (prefers-reduced-motion:reduce){.dfall,.dflip,.dsway{animation:none}.dfall,.dfly{display:none}}
+</style><defs><linearGradient id="dwing0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd6e7"/><stop offset="1" stop-color="#f25f9c"/></linearGradient><linearGradient id="dwing1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9dcff"/><stop offset="1" stop-color="#8e5bd6"/></linearGradient></defs><g transform="translate(473,0)"><g class="dfall" style="--drop:162px;animation-duration:10.8s;animation-delay:-9.2s"><g class="dsway" style="animation-duration:2.3s"><path d="M0,-10C7,-8 9,2 2,10L0,7L-2,10C-9,2 -7,-8 0,-10Z" fill="#c8a2ff" transform="scale(0.70)"/></g></g></g><g transform="translate(657,0)"><g class="dfall" style="--drop:162px;animation-duration:7.2s;animation-delay:-3.1s"><g class="dsway" style="animation-duration:2.6s"><path d="M0,-10C7,-8 9,2 2,10L0,7L-2,10C-9,2 -7,-8 0,-10Z" fill="#f7a8c4" transform="scale(0.52)"/></g></g></g><g transform="translate(1264,0)"><g class="dfall" style="--drop:162px;animation-duration:10.7s;animation-delay:-9.0s"><g class="dsway" style="animation-duration:2.6s"><path d="M0,-10C7,-8 9,2 2,10L0,7L-2,10C-9,2 -7,-8 0,-10Z" fill="#c8a2ff" transform="scale(0.78)"/></g></g></g><g transform="translate(314,0)"><g class="dfall" style="--drop:162px;animation-duration:8.4s;animation-delay:-1.8s"><g class="dsway" style="animation-duration:3.3s"><path d="M0,-10C7,-8 9,2 2,10L0,7L-2,10C-9,2 -7,-8 0,-10Z" fill="#f7a8c4" transform="scale(0.75)"/></g></g></g><g transform="translate(264,0)"><g class="dfall" style="--drop:162px;animation-duration:6.9s;animation-delay:-5.5s"><g class="dsway" style="animation-duration:3.1s"><path d="M0,-10C7,-8 9,2 2,10L0,7L-2,10C-9,2 -7,-8 0,-10Z" fill="#ffc2da" transform="scale(0.72)"/></g></g></g><g transform="translate(1114,0)"><g class="dfall" style="--drop:162px;animation-duration:7.3s;animation-delay:-3.7s"><g class="dsway" style="animation-duration:3.4s"><path d="M0,-10C7,-8 9,2 2,10L0,7L-2,10C-9,2 -7,-8 0,-10Z" fill="#c8a2ff" transform="scale(0.79)"/></g></g></g></g></svg>
